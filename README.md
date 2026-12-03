@@ -1,7 +1,7 @@
 # Trần Nguyên Khải
 
 **Data Science • Model Training**  
-Ho Chi Minh City, Vietnam · [khaitran17635@gmail.com](mailto:khaitran17635@gmail.com)
+Ho Chi Minh City, Vietnam 
 
 Data Science student at HUIT focused on machine learning, computer vision and data pipelines.
 

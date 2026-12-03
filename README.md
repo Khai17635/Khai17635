@@ -20,8 +20,6 @@ Data Science student at HUIT focused on machine learning, computer vision and da
 ### Projects
 
 - **Crypto Forecasting & Sentiment Analysis** — Multi-horizon ETH prediction with **LSTM**, **Bi-LSTM**, **Transformer**, and **Kalman Filter**.
-- **PatchCore Anomaly Detection** — One-class visual defect detection using **Memory Bank** and **Coreset Subsampling**.
-- **DDoS Traffic Classification** — Distributed ETL and ML pipeline on **CIC-DDoS2019** with **Hadoop**, **Hive**, and **PySpark**.
 - **Financial News Event Extraction** — Multilingual NER web app powered by **XLM-RoBERTa** and **Flask**.
 
 ---
